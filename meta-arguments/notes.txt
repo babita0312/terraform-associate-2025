@@ -1,0 +1,14 @@
+https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle
+
+# create_before_destroy (bool) --  create the new resource before destroying the old one
+# prevent_destroy (bool)  --- prevents the resource from being destroyed like a safety net 
+
+# ignore_changes (list of attribute names) -- cntrols which attributes of the resource should not be updated
+# replace_triggered_by (list of resource or attribute references) -- forces the resource to be replaced when the specified resources or attributes change
+
+--> set data type need a "type"
+variable "myset"
+type = set(string)  --> else you will get error
+--> duplicate not allowed in "set" data type
+
+) list - maintain the order of item however in set it doen not matters

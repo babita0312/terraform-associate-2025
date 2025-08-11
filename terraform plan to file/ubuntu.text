@@ -1,0 +1,7 @@
+# steps to do it in ubuntu as json format website public onc is not safe for production so you can get json data in linux
+1. install ubuntu
+2. install terraform
+3.terraform init
+3.terraform show -json text.plan | jq
+
+> jq - commandline JSON processor [version 1.7]

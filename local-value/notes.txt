@@ -1,0 +1,10 @@
+https://developer.hashicorp.com/terraform/language/v1.1.x/configuration-0-11/locals
+
+you can reference one local value from another local value as long as the reference follows a valid dependency order
+
+locals {
+  base_name = "myapp"
+  full_name = "${local.base_name}-production"
+}
+
+local.full_name references local.base_name — this is allowed and valid.

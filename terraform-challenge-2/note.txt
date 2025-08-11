@@ -1,0 +1,3 @@
+notes:  only terraform-destroy command is not the one which can destaroy the infratructure 
+you can resmove the code from configuraion file
+and run terraform apply command 

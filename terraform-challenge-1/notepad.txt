@@ -1,0 +1,4 @@
+1 . check total number of iam user  
+2. display all user name as Output -- https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_users
+2 . need to create user with syntax - admin-user-accountid ==== https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity
+3 . 

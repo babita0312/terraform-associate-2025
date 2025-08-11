@@ -1,0 +1,5 @@
+module "department" {
+  source = "./module"
+ 
+  
+}

@@ -1,0 +1,15 @@
+> # terraform output arn --- directly you can run to get resource details like "output" block or state file
+  To get the Logs details in window you need to set Env variable in Advanced setting uder system
+> # set TF_LOG=INFO> 
+
+# terraform graph | dot -Tsvg > graph.svg
+# terraform import aws_vpc.test_vpc vpc-id  ----> command to import the resource
+
+# Teraform --> required_version
+required_providers {}
+target --> if you have multiple .tf files and you want ot run only specific in the folder
+  # tearrform plan -target aws_iam_user.myuser1
+
+--------
+$ terraform plan -refresh=false
+skip the default behaviour to call API 

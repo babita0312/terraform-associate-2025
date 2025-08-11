@@ -1,0 +1,6 @@
+https://developer.hashicorp.com/terraform/language/state/remote-state-data
+
+The terraform_remote_state Data Source -- The terraform_remote_state data source uses the latest state snapshot from a specified 
+state backend to retrieve the root module output values from some other Terraform configuration.
+
+This code id basically createing eip from networking team and in security team, it is fetching the ip address from other team's state file output data and whitelist in cider block

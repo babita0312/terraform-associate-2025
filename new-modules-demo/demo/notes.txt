@@ -1,0 +1,5 @@
+https://developer.hashicorp.com/terraform/language/modules/sources
+
+A local path must begin with either ./ or ../ to indicate that a local path
+
+Note : git must installed and path must be set in enviroment varisble in windos

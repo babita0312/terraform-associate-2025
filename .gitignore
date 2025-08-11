@@ -1,0 +1,30 @@
+# .gitignore for Terraform projects
+
+# Local .terraform directories
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Terraform variable files with sensitive data
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan output
+*.tfplan
+
+# .terraform.lock.hcl can be committed, but you may ignore it if you wish
+# .terraform.lock.hcl
+
+# VS Code settings
+.vscode/

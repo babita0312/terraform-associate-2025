@@ -1,0 +1,10 @@
+https://developer.hashicorp.com/terraform/language/resources/provisioners/connection
+
+if connection not works -- first check "ssh -i tf-demo.pem ec2-user@ip" in cli
+chmod file permission
+
+---
+In case if provisioners fail then in .tfstate file status would be "tainted"
+and apply command will fail. So to stop this situation 
+use on_failure = continue. Attached scrren shot
+

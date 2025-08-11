@@ -1,0 +1,6 @@
+1. terraform workspace list
+2. terraform workspace select prod ----> switch to different enviroment or workspace
+3. terraform workspace show ---> show you the current workspace in which you r working
+4. terraform workspace new <prod> -- create new one
+
+note : if you use workspace it will create one oe folder as terraform.tfstate.d

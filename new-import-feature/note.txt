@@ -1,0 +1,12 @@
+// This Terraform configuration imports an existing AWS security group into the state file.
+// and import block is used to import the security group with the specified ID.
+// https://developer.hashicorp.com/terraform/language/import
+
+important note : Terraform 1.5 introduced automatic code generation for imported resource.
+
+1. create import block using "id" & "to"
+2. run plan command using -- terraform plan -generate-config-out="mysg.tf"
+3. it will create mysg.tf file in your code folder but not terraform.tfstate file
+4. run apply command and it will crete terraform.tfstate file
+5. now you change anything in mysg.tf file manually and run again apply command you see in console that change will reflect
+

@@ -1,0 +1,2 @@
+To get the Logs details in window you need to set Env variable in Advanced setting uder system
+set TF_LOG=INFO

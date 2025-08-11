@@ -1,0 +1,8 @@
+Terraform State commands :
+terraform state list
+terraform state pull
+terraform state show  ---- > show the attributes of single resource details
+terraform state mv
+terraform state rm  -- use this when you need to remove the resource from Terraform's state file witout 
+destroying it. 
+
